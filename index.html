@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Политика конфиденциальности — Dopamine Market</title>
+<meta name="description" content="Политика конфиденциальности мобильной игры «Dopamine Market»." />
+<meta name="robots" content="index, follow" />
+<style>
+  :root {
+    --primary: #7C3AED;
+    --primary-dark: #5B21B6;
+    --primary-light: #EDE9FE;
+    --bg: #F5F5F5;
+    --surface: #FFFFFF;
+    --border: #E5E7EB;
+    --text: #1A1A1A;
+    --text-secondary: #6B7280;
+    --radius-card: 16px;
+    --radius-inner: 12px;
+    --shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 8px 24px rgba(16, 24, 40, 0.06);
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 16px 64px;
+  }
+
+  /* Шапка — фиолетовый градиент, эмодзи как в приложении */
+  .hero {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    color: #fff;
+    border-radius: var(--radius-card);
+    padding: 32px 24px;
+    text-align: center;
+    box-shadow: var(--shadow);
+  }
+
+  .hero .badge {
+    font-size: 44px;
+    line-height: 1;
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+
+  .hero .subtitle {
+    margin: 6px 0 0;
+    font-size: 14px;
+    font-weight: 500;
+    opacity: 0.85;
+  }
+
+  /* Карточка метаданных */
+  .meta {
+    margin-top: 16px;
+    background: var(--surface);
+    border-radius: var(--radius-card);
+    padding: 20px 24px;
+    box-shadow: var(--shadow);
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 16px;
+    font-size: 14px;
+  }
+
+  .meta dt {
+    color: var(--text-secondary);
+    font-weight: 600;
+    margin: 0;
+  }
+
+  .meta dd {
+    margin: 0;
+  }
+
+  /* Основная карточка с текстом */
+  .card {
+    margin-top: 16px;
+    background: var(--surface);
+    border-radius: var(--radius-card);
+    padding: 8px 28px 28px;
+    box-shadow: var(--shadow);
+  }
+
+  .card h2 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--primary-dark);
+    margin: 28px 0 8px;
+    padding-top: 4px;
+  }
+
+  .card h2 .num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 24px;
+    padding: 0 6px;
+    margin-right: 8px;
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 800;
+    vertical-align: 1px;
+  }
+
+  .card p { margin: 8px 0; }
+
+  .card ul {
+    margin: 8px 0;
+    padding-left: 22px;
+  }
+
+  .card li { margin: 6px 0; }
+
+  .card strong { font-weight: 700; }
+
+  a {
+    color: var(--primary);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(124, 58, 237, 0.3);
+  }
+
+  a:hover { border-bottom-color: var(--primary); }
+
+  .callout {
+    margin: 16px 0 4px;
+    padding: 14px 18px;
+    background: var(--primary-light);
+    border-radius: var(--radius-inner);
+    font-size: 14px;
+    color: var(--primary-dark);
+  }
+
+  .divider {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 24px 0 0;
+  }
+
+  footer {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+
+  @media (max-width: 520px) {
+    .card { padding: 4px 20px 24px; }
+    .meta { padding: 16px 20px; grid-template-columns: 1fr; gap: 2px; }
+    .meta dt { margin-top: 10px; }
+    .meta dd { margin-bottom: 2px; }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17151C;
+      --surface: #211E29;
+      --border: #332F3D;
+      --text: #ECEAF0;
+      --text-secondary: #A29DAE;
+      --primary-light: #2E2547;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+    .card h2 { color: #C4B5FD; }
+    .card h2 .num { color: #C4B5FD; }
+    .callout { color: #C4B5FD; }
+    a { color: #C4B5FD; border-bottom-color: rgba(196, 181, 253, 0.35); }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="hero">
+    <span class="badge" aria-hidden="true">🛍️</span>
+    <h1>Политика конфиденциальности</h1>
+    <p class="subtitle">приложение «Dopamine Market»</p>
+  </div>
+
+  <dl class="meta">
+    <dt>Дата вступления в силу</dt>
+    <dd>1 сентября 2026 г.</dd>
+    <dt>Разработчик</dt>
+    <dd>Самозанятый (налог на профессиональный доход)</dd>
+    <dt>Контакт</dt>
+    <dd><a href="mailto:rafomatic@mail.ru">rafomatic@mail.ru</a></dd>
+    <dt>Адрес публикации</dt>
+    <dd><a href="https://raf-g.github.io/shopGame-privacy/">raf-g.github.io/shopGame-privacy</a></dd>
+  </dl>
+
+  <div class="card">
+    <p>
+      Полные реквизиты разработчика как оператора указаны в карточке приложения
+      в RuStore и предоставляются по запросу на адрес выше.
+    </p>
+
+    <h2><span class="num">1</span>О приложении</h2>
+    <p>
+      «Dopamine Market» — игра-симулятор маркетплейса. Все товары, бренды, цены,
+      отзывы, заказы и денежный баланс в игре вымышлены. Приложение не проводит
+      реальных покупок, доставок и платежей.
+    </p>
+
+    <h2><span class="num">2</span>Какие данные обрабатываются</h2>
+    <p><strong>Данные, которые остаются только на вашем устройстве:</strong></p>
+    <ul>
+      <li>
+        игровой прогресс: баланс, уровень, история заказов, разблокированные
+        достижения, статистика игры, настройки;
+      </li>
+      <li>
+        имя и адрес электронной почты, если вы указали их на экране приветствия.
+        Эти поля необязательны (кнопка «Пропустить») и используются исключительно
+        для оформления профиля внутри игры.
+      </li>
+    </ul>
+    <p>
+      Эти данные хранятся в локальном хранилище устройства, не передаются
+      разработчику и не покидают устройство. Мы не располагаем серверами, которые
+      принимали бы игровые данные.
+    </p>
+    <p><strong>Данные, которые обрабатываются при показе рекламы:</strong></p>
+    <p>
+      Если в установленной у вас сборке включён показ рекламы, рекламная сеть
+      <strong>Яндекс Реклама</strong> (SDK «Яндекс Мобильная Реклама») получает
+      обезличенные технические данные об устройстве (рекламный идентификатор,
+      модель устройства, версия ОС, язык, примерный регион по IP, данные о
+      взаимодействии с рекламным блоком). Состав данных и цели их обработки
+      определяются политикой конфиденциальности Яндекса:
+      <a href="https://yandex.ru/legal/confidential/">yandex.ru/legal/confidential</a>.
+    </p>
+    <p>
+      Других сетевых запросов приложение не совершает: каталог, изображения и вся
+      игровая логика работают офлайн.
+    </p>
+
+    <h2><span class="num">3</span>Дети</h2>
+    <p>
+      Приложение не предназначено для детей младше требуемого магазином возраста
+      и не собирает сознательно данные детей.
+    </p>
+
+    <h2><span class="num">4</span>Передача данных третьим лицам</h2>
+    <p>
+      Разработчик не передаёт кому-либо игровые данные, имя или e-mail.
+      Единственный внешний обработчик — рекламная сеть, и только в объёме,
+      описанном в разделе 2, и только когда реклама включена.
+    </p>
+
+    <h2><span class="num">5</span>Ваши права и управление данными</h2>
+    <ul>
+      <li>
+        Все локальные данные удаляются при удалении приложения или через функцию
+        полного сброса в отладочной панели (в отладочных сборках).
+      </li>
+      <li>
+        Рекламный идентификатор можно сбросить или ограничить в системных
+        настройках устройства.
+      </li>
+    </ul>
+
+    <h2><span class="num">6</span>Изменения политики</h2>
+    <p>
+      Актуальная версия политики всегда доступна по адресу публикации и из экрана
+      «О приложении» внутри игры.
+    </p>
+
+    <h2><span class="num">7</span>Контакты</h2>
+    <p class="callout">
+      По вопросам обработки данных: <a href="mailto:rafomatic@mail.ru">rafomatic@mail.ru</a>
+    </p>
+
+    <hr class="divider" />
+  </div>
+
+  <footer>
+    © 2026 Dopamine Market. Игра-симулятор. Все товары и деньги виртуальные.
+  </footer>
+</main>
+</body>
+</html>
